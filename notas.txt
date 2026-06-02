@@ -1,5 +1,0 @@
-pendientes
-- llave pgp nueva para el foro (ed25519)
-- session en el otro equipo, tox de respaldo
-- NO reusar alias ni frases afuera (jaja)
-- DMN{4l14s_r3us4d0}
